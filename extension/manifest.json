@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Hate to Harmony",
+  "description": "Détection intelligente & positive du contenu toxique sur les réseaux sociaux",
+  "version": "2.0",
+
+  "permissions": ["storage", "activeTab", "scripting", "identity"],
+
+  "oauth2": {
+    "client_id": "523419302184-adncikquh0la93ocafmi8174ion8c2br.apps.googleusercontent.com",
+    "scopes": ["openid", "email", "profile"]
+  },
+
+  "host_permissions": [
+    "https://*.facebook.com/*",
+    "https://*.instagram.com/*",
+    "https://*.messenger.com/*",
+    "https://*.twitter.com/*",
+    "https://*.x.com/*",
+    "https://*.tiktok.com/*",
+    "http://localhost/*",
+    "http://localhost:5000/*",
+    "http://localhost:8000/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

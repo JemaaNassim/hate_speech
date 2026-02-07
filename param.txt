@@ -1,0 +1,31 @@
+#### 3.1.6 Paramètres Personnalisables Complets
+**Écran "Paramètres"** dans app (accessible via menu) :
+
+| Paramètre | Options | Défaut | But | Statut Implémentation |
+|-----------|---------|--------|-----|----------------------|
+| **Types Hate Speech** | □ Racisme □ Sexisme □ Religieux □ LGBTQ+ □ Handicap □ Autres | Tous cochés | Adapter détection à préférences | ✅ Implémenté |
+| **Types de Contenu** | □ Texte □ Image □ Audio □ Vidéo | Texte & Image cochés | Choisir types de contenu à analyser | ✅ Implémenté |
+| **Action par Défaut** | Bloquer / Modifier auto / Juste alerter | Modifier auto | Choix intervention | ✅ Implémenté |
+| **Sensibilité IA** | Bas / Moyen / Haut | Moyen | Faux positifs vs recall | ✅ Implémenté |
+| **Mode Rapide** | ON/OFF | ON (Défaut) | Désactive animations/délais | ✅ Implémenté |
+| **Vidéo Éducative** | ON/OFF | OFF (Optionnel) | Contenu éducatif supplémentaire | ✅ Implémenté |
+| **Langue/Dialecte** | Auto / Français / English / العربية | Auto (Défaut) | Prompt & suggestions localisées | ✅ Implémenté |
+| **Notifications** | ON/OFF | ON | Consentement | ✅ Implémenté |
+| — Fréquence synthèse | Quotidienne / Hebdo / Mensuelle | Hebdo | Préférence fréquence | ✅ Implémenté |
+| — Style notif | Détaillé (stats) / Court (résumé) / Éducatif (conseil) | Détaillé | Format message | ✅ Implémenté |
+| **Privacy & Data** | | | | |
+| — Sync cloud ? | ON/OFF | ON (avec pop warning) | Opt-in cloud storage | ✅ Implémenté |
+| — Export mes données ? | Bouton | N/A | RGPD : droit accès | ✅ Implémenté |
+| — Effacer tout ? | Bouton (confirmation) | N/A | RGPD : droit oubli | ✅ Implémenté |
+| **Accessibilité** | □ Lecteur d'écran □ Texte plus grand □ Mode sombre | Selon OS | Inclusion | ✅ Implémenté |
+| **Mode Gardien** | ON/OFF (Link with Parent App) | OFF | Family Safety Sync | ✅ Implémenté |
+
+### 3.1.8 Notifications Multi-Canaux
+**Priorité & Recommandation** :
+
+| Canal | Priorité | Utilisation | Coût | Implémentation | Délai |
+|-------|----------|-----------|------|-----------------|--------|
+| **Push (Firebase)** | 🟢 Haute | Alertes live ("Hate détecté!"), synthèse hebdo | Gratuit | Firebase FCM SDK | Instantané |
+| **Email** | 🟡 Moyenne | Synthèse détaillée + graphs, rapports mensuels | Gratuit/low (~€50/mois pour 10k) | SendGrid/Mailgun API | 5-15 min |
+| **SMS (optionnel)** | 🟠 Basse | Alertes critiques "Hate pattern - Check app" | Payant (~€0.05/SMS, user assume) | Twilio/Infobip | 30s |
+| **Appel Téléphonique (Vapi)** | 🔴 Premium | Coaching vocal hebdo (future, premium) | Payant (~€0.10/min) | Vapi.ai API | 1-3 min |

@@ -1,0 +1,27 @@
+# requirements.txt - Hate to Harmony API
+
+# FastAPI & Server
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.6
+pydantic>=2.0.0
+python-multipart>=0.0.9
+
+# Groq AI
+groq>=0.8.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Audio Processing
+pydub>=0.25.0
+hume>=0.12.0
+
+# Streamlit (for standalone UI)
+streamlit>=1.30.0
+
+# Utils
+typing-extensions>=4.12.0
+
+# Fake News Detection
+agno
+tavily-python

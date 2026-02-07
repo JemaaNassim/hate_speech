@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #333;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 16px;
+}
+
+.header .logo {
+  font-size: 24px;
+}
+
+.header h3 {
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.user-section {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.logged-out p {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.logged-out input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.logged-out input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  width: 100%;
+  padding: 8px;
+  background: #f0f0f0;
+  color: #666;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.link-text {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 10px;
+  color: #888;
+}
+
+.link-text a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.logged-in {
+  text-align: center;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.user-avatar {
+  font-size: 20px;
+}
+
+#userEmail {
+  font-size: 13px;
+  color: #333;
+  font-weight: 500;
+}
+
+.features {
+  background: white;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+
+.features h4 {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.features label {
+  display: block;
+  padding: 8px 0;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.features label:last-child {
+  border-bottom: none;
+}
+
+.features input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.stats {
+  background: white;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+
+.stats h4 {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 12px;
+  color: #666;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-row span:last-child {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.footer {
+  text-align: center;
+  padding-top: 8px;
+}
+
+.footer a {
+  color: white;
+  font-size: 12px;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.footer a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.error-msg {
+  color: #e74c3c;
+  font-size: 11px;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.btn-google {
+  width: 100%;
+  padding: 10px 12px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-google:hover {
+  background: #f8f8f8;
+  border-color: #ccc;
+}
+
+.google-icon {
+  flex-shrink: 0;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 16px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.divider span {
+  padding: 0 12px;
+  font-size: 11px;
+  color: #999;
+  font-weight: 500;
+}
+
+.features label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.history h4 {
+  margin: 16px 0 8px;
+  color: #555;
+}
+
+#history {
+  height: 100px;
+  overflow: auto;
+  background: #f9f9f9;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #666;
+}
